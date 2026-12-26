@@ -3,8 +3,8 @@ window.S3HAP_HUB = {
  "site": {
   "title": "삼둥3합 무료 레시피 자료실",
   "subtitle": "쇼츠에서 본 번호를 입력하면 30분 집밥 레시피가 바로 열려요!",
-  "count": 24,
-  "updated": "2026-12-26",
+  "count": 25,
+  "updated": "2026-12-27",
   "appUrl": "https://g898598-cyber.github.io/samdung-3hap/",
   "mainShopUrl": "https://link.inpock.co.kr/pstk3",
   "shortsCount": 19,
@@ -13,7 +13,8 @@ window.S3HAP_HUB = {
    3,
    10,
    11,
-   12
+   12,
+   25
   ]
  },
  "episodes": [
@@ -2359,6 +2360,72 @@ window.S3HAP_HUB = {
     "url": "https://naver.me/5YopZY5V",
     "name": "53번 상주이장님농장 26년 국산 햇고춧가루 500g 보통맛",
     "main": false
+   }
+  },
+  {
+   "no": 25,
+   "id": "gamjachaejeon",
+   "dish": "감자채전",
+   "name": "바삭한 10분 감자채전",
+   "tagline": "끝까지 바삭한 비결, 전분가루 1큰술",
+   "category": "전·부침",
+   "time": 10,
+   "servings": 2,
+   "image": "assets/img/gamjachaejeon.jpg",
+   "ingredients": {
+    "main": [
+     {
+      "n": "감자 (중간 크기)",
+      "amount": "2개 (약 400g)"
+     },
+     {
+      "n": "소금",
+      "amount": "한 꼬집"
+     },
+     {
+      "n": "식용유",
+      "amount": "넉넉히"
+     },
+     {
+      "n": "전분가루 (감자 전분, 비밀 재료)",
+      "amount": "1큰술"
+     }
+    ],
+    "sauce": []
+   },
+   "steps": [
+    {
+     "title": "감자 채 썰기",
+     "desc": "감자 2개는 껍질을 벗기고 곱게 채 썹니다. 채칼을 쓰면 1분이면 됩니다.",
+     "timerMin": null
+    },
+    {
+     "title": "물기 꼭 짜기",
+     "desc": "채 썬 감자는 물에 살짝 헹군 뒤 면포에 싸서 물기를 꼭 짭니다. 물기를 빼야 눅눅해지지 않습니다.",
+     "timerMin": null
+    },
+    {
+     "title": "반죽에 비밀 재료",
+     "desc": "볼에 감자채, 소금 한 꼬집, 비밀 재료인 전분가루(감자 전분) 1큰술을 넣고 고루 버무립니다.",
+     "timerMin": null
+    },
+    {
+     "title": "얇게 펴서 앞뒤 3분씩",
+     "desc": "기름을 넉넉히 두른 팬을 중불로 달군 뒤 감자채를 얇게 펴고 앞뒤로 3분씩 노릇하게 부칩니다.",
+     "timerMin": 3
+    },
+    {
+     "title": "마무리",
+     "desc": "키친타월에 올려 기름기를 살짝 빼면 완성입니다. 간이 부족하면 소금 한 꼬집 더 뿌립니다.",
+     "timerMin": null
+    }
+   ],
+   "shorts": null,
+   "shortsTitle": "끝까지 바삭한 10분 감자채전 — 비밀 재료 1큰술, 감자 2개 비율 (2인분)",
+   "shop": {
+    "url": "https://link.inpock.co.kr/pstk3",
+    "name": "추천 조리도구·식재료 모아보기",
+    "main": true
    }
   }
  ]
