@@ -7,14 +7,13 @@ window.S3HAP_HUB = {
   "updated": "2026-12-26",
   "appUrl": "https://g898598-cyber.github.io/samdung-3hap/",
   "mainShopUrl": "https://link.inpock.co.kr/pstk3",
-  "shortsCount": 18,
+  "shortsCount": 19,
   "noShortsNos": [
    1,
    3,
    10,
    11,
-   12,
-   24
+   12
   ]
  },
  "episodes": [
@@ -2354,8 +2353,8 @@ window.S3HAP_HUB = {
      "timerMin": null
     }
    ],
-   "shorts": null,
-   "shortsTitle": null,
+   "shorts": "https://youtube.com/shorts/BzAnj1b-CaM",
+   "shortsTitle": "불 없이 10분 두부 참치조림 — 양념에 비밀 재료 1큰술, 전자레인지 양념 비율 (2인분)",
    "shop": {
     "url": "https://naver.me/5YopZY5V",
     "name": "53번 상주이장님농장 26년 국산 햇고춧가루 500g 보통맛",
