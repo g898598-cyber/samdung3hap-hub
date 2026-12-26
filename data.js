@@ -7,14 +7,13 @@ window.S3HAP_HUB = {
   "updated": "2026-12-27",
   "appUrl": "https://g898598-cyber.github.io/samdung-3hap/",
   "mainShopUrl": "https://link.inpock.co.kr/pstk3",
-  "shortsCount": 19,
+  "shortsCount": 20,
   "noShortsNos": [
    1,
    3,
    10,
    11,
-   12,
-   25
+   12
   ]
  },
  "episodes": [
@@ -2420,7 +2419,7 @@ window.S3HAP_HUB = {
      "timerMin": null
     }
    ],
-   "shorts": null,
+   "shorts": "https://youtube.com/shorts/7chQgfUCM4c",
    "shortsTitle": "끝까지 바삭한 10분 감자채전 — 비밀 재료 1큰술, 감자 2개 비율 (2인분)",
    "shop": {
     "url": "https://link.inpock.co.kr/pstk3",
