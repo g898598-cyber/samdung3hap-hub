@@ -68,9 +68,9 @@
   }
   function submitSearch() {
     var raw = $('noInput').value.trim();
-    if (!raw) { setMsg('번호를 입력해 주세요. (1~23)', false); $('noInput').focus(); return; }
+    if (!raw) { setMsg('번호를 입력해 주세요. (1~24)', false); $('noInput').focus(); return; }
     var m = raw.match(/\d+/);
-    if (!m) { setMsg('숫자로 된 번호만 입력할 수 있어요. (예: 23)', false); $('noInput').select(); return; }
+    if (!m) { setMsg('숫자로 된 번호만 입력할 수 있어요. (예: 24)', false); $('noInput').select(); return; }
     var no = parseInt(m[0], 10);
     if (!BY_NO[no]) {
       setMsg('아직 등록되지 않은 번호예요. 아래 목록에서 골라 주세요!', false);
@@ -163,7 +163,7 @@
       nextEl.setAttribute('aria-disabled', 'true');
       nextEl.removeAttribute('href');
       nextEl.removeAttribute('data-no');
-      nextEl.innerHTML = '<span class="p-label">다음 번호 →</span><span class="p-name">#23 최신</span>';
+      nextEl.innerHTML = '<span class="p-label">다음 번호 →</span><span class="p-name">#24 최신</span>';
     }
   }
 
@@ -188,7 +188,7 @@
     }
   }
 
-  /* ───── URL 라우팅 (#23 / ?no=23) ───── */
+  /* ───── URL 라우팅 (#24 / ?no=24) ───── */
   function urlNo() {
     var h = '';
     try { h = decodeURIComponent(location.hash.replace(/^#\/?/, '')).trim(); } catch (err) { h = location.hash.replace(/^#\/?/, '').trim(); }

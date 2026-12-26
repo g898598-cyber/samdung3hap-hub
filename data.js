@@ -3,7 +3,7 @@ window.S3HAP_HUB = {
  "site": {
   "title": "삼둥3합 무료 레시피 자료실",
   "subtitle": "쇼츠에서 본 번호를 입력하면 30분 집밥 레시피가 바로 열려요!",
-  "count": 23,
+  "count": 24,
   "updated": "2026-12-26",
   "appUrl": "https://g898598-cyber.github.io/samdung-3hap/",
   "mainShopUrl": "https://link.inpock.co.kr/pstk3",
@@ -13,7 +13,8 @@ window.S3HAP_HUB = {
    3,
    10,
    11,
-   12
+   12,
+   24
   ]
  },
  "episodes": [
@@ -2255,6 +2256,110 @@ window.S3HAP_HUB = {
     "url": "https://link.inpock.co.kr/pstk3",
     "name": "추천 조리도구·식재료 모아보기",
     "main": true
+   }
+  },
+  {
+   "no": 24,
+   "id": "dubu-chamchi-jorim",
+   "dish": "두부 참치조림",
+   "name": "불 없이 10분 두부 참치 전자레인지",
+   "tagline": "전자레인지 10분·참치액 한 숟갈",
+   "category": "반찬",
+   "time": 10,
+   "servings": 2,
+   "image": "assets/img/dubu-chamchi-jorim.jpg",
+   "ingredients": {
+    "main": [
+     {
+      "n": "두부",
+      "amount": "1모"
+     },
+     {
+      "n": "참치캔",
+      "amount": "1캔 (기름 뺀 것)"
+     },
+     {
+      "n": "대파",
+      "amount": "0.5대"
+     },
+     {
+      "n": "계란",
+      "amount": "1개"
+     },
+     {
+      "n": "통깨",
+      "amount": "약간"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "진간장",
+      "amount": "2큰술"
+     },
+     {
+      "n": "고춧가루",
+      "amount": "1큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "amount": "1큰술"
+     },
+     {
+      "n": "올리고당",
+      "amount": "1큰술"
+     },
+     {
+      "n": "물",
+      "amount": "3큰술"
+     },
+     {
+      "n": "참치액 (비밀 재료)",
+      "amount": "1큰술"
+     },
+     {
+      "n": "참기름",
+      "amount": "1큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "두부 썰어 2분 돌리기",
+     "desc": "두부 한 모는 먹기 좋게 썰어 전자레인지 용기에 담아 2분 돌린 뒤 나온 물을 버립니다. 간수를 버려야 양념이 착 붙습니다.",
+     "timerMin": 2
+    },
+    {
+     "title": "양념장 만들기",
+     "desc": "볼에 진간장·고춧가루·다진 마늘·올리고당·물과 비밀 재료인 참치액 1큰술을 넣어 섞습니다.",
+     "timerMin": null
+    },
+    {
+     "title": "참치·대파 올리기",
+     "desc": "두부 위에 기름 뺀 참치 한 캔과 송송 썬 대파를 올리고 양념장을 고루 붓습니다.",
+     "timerMin": null
+    },
+    {
+     "title": "뚜껑 덮어 3분",
+     "desc": "뚜껑을 덮어 전자레인지에 3분 돌립니다.",
+     "timerMin": 3
+    },
+    {
+     "title": "계란 올려 2분 더",
+     "desc": "계란 한 개를 올리고 노른자를 터뜨려 2분 더 돌립니다. 노른자는 꼭 터뜨립니다.",
+     "timerMin": 2
+    },
+    {
+     "title": "마무리",
+     "desc": "참기름 1큰술과 통깨를 뿌리면 완성입니다. 밥 위에 얹어 비벼 먹어도 좋습니다.",
+     "timerMin": null
+    }
+   ],
+   "shorts": null,
+   "shortsTitle": null,
+   "shop": {
+    "url": "https://naver.me/5YopZY5V",
+    "name": "53번 상주이장님농장 26년 국산 햇고춧가루 500g 보통맛",
+    "main": false
    }
   }
  ]
