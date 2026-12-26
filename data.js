@@ -2419,7 +2419,7 @@ window.S3HAP_HUB = {
      "timerMin": null
     }
    ],
-   "shorts": "https://youtube.com/shorts/7chQgfUCM4c",
+   "shorts": "https://youtube.com/shorts/ox6E1B8BSJQ",
    "shortsTitle": "끝까지 바삭한 10분 감자채전 — 비밀 재료 1큰술, 감자 2개 비율 (2인분)",
    "shop": {
     "url": "https://link.inpock.co.kr/pstk3",
