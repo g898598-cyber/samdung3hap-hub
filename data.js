@@ -7,14 +7,13 @@ window.S3HAP_HUB = {
   "updated": "2026-12-27",
   "appUrl": "https://g898598-cyber.github.io/samdung-3hap/",
   "mainShopUrl": "https://link.inpock.co.kr/pstk3",
-  "shortsCount": 20,
+  "shortsCount": 21,
   "noShortsNos": [
    1,
    3,
    10,
    11,
-   12,
-   26
+   12
   ]
  },
  "episodes": [
@@ -2528,7 +2527,7 @@ window.S3HAP_HUB = {
      "timerMin": 2
     }
    ],
-   "shorts": "",
+   "shorts": "https://youtube.com/shorts/DpahYt9Gnh0",
    "shortsTitle": "매콤달콤 밥도둑 돼지갈비찜 — 비밀 재료 반 큰술, 고추장 2·진간장 4 양념 비율 (3인분 50분)",
    "shop": {
     "url": "https://link.inpock.co.kr/pstk3",
