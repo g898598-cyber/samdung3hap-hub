@@ -3,7 +3,7 @@ window.S3HAP_HUB = {
  "site": {
   "title": "삼둥3합 무료 레시피 자료실",
   "subtitle": "쇼츠에서 본 번호를 입력하면 30분 집밥 레시피가 바로 열려요!",
-  "count": 25,
+  "count": 26,
   "updated": "2026-12-27",
   "appUrl": "https://g898598-cyber.github.io/samdung-3hap/",
   "mainShopUrl": "https://link.inpock.co.kr/pstk3",
@@ -13,7 +13,8 @@ window.S3HAP_HUB = {
    3,
    10,
    11,
-   12
+   12,
+   26
   ]
  },
  "episodes": [
@@ -2421,6 +2422,114 @@ window.S3HAP_HUB = {
    ],
    "shorts": "https://youtube.com/shorts/ox6E1B8BSJQ",
    "shortsTitle": "끝까지 바삭한 10분 감자채전 — 비밀 재료 1큰술, 감자 2개 비율 (2인분)",
+   "shop": {
+    "url": "https://link.inpock.co.kr/pstk3",
+    "name": "추천 조리도구·식재료 모아보기",
+    "main": true
+   }
+  },
+  {
+   "no": 26,
+   "id": "dwaeji-galbi-jjim",
+   "dish": "돼지갈비찜",
+   "name": "매콤달콤 밥도둑 돼지갈비찜",
+   "tagline": "매콤달콤, 밥도둑 갈비",
+   "category": "고기",
+   "time": 50,
+   "servings": 3,
+   "image": "assets/img/dwaeji-galbi-jjim.jpg",
+   "ingredients": {
+    "main": [
+     {
+      "n": "돼지갈비",
+      "amount": "900g"
+     },
+     {
+      "n": "무",
+      "amount": "250g"
+     },
+     {
+      "n": "양파",
+      "amount": "1개"
+     },
+     {
+      "n": "대파",
+      "amount": "2대"
+     },
+     {
+      "n": "통마늘",
+      "amount": "6쪽"
+     },
+     {
+      "n": "청양고추",
+      "amount": "2개"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "고추장",
+      "amount": "2큰술"
+     },
+     {
+      "n": "진간장",
+      "amount": "4큰술"
+     },
+     {
+      "n": "설탕",
+      "amount": "2큰술"
+     },
+     {
+      "n": "맛술",
+      "amount": "3큰술"
+     },
+     {
+      "n": "다진 마늘",
+      "amount": "1큰술"
+     },
+     {
+      "n": "생강즙 (비밀 재료)",
+      "amount": "0.5큰술"
+     },
+     {
+      "n": "물",
+      "amount": "3컵"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "핏물·데치기",
+     "desc": "갈비를 찬물에 20분 담가 핏물을 빼고 끓는 물에 5분 데칩니다.",
+     "timerMin": 25
+    },
+    {
+     "title": "양념 버무리기",
+     "desc": "데친 갈비에 고추장·진간장·설탕·맛술·다진 마늘·생강즙(비밀 재료)을 버무려 10분 둡니다.",
+     "timerMin": 10
+    },
+    {
+     "title": "끓이기",
+     "desc": "물 3컵을 붓고 끓어오르면 중불에서 15분 끓입니다.",
+     "timerMin": 15
+    },
+    {
+     "title": "무 넣기",
+     "desc": "큼직한 무와 통마늘을 넣고 12분 더 조립니다.",
+     "timerMin": 12
+    },
+    {
+     "title": "양파·고추",
+     "desc": "양파와 청양고추를 넣고 4분 익힙니다.",
+     "timerMin": 4
+    },
+    {
+     "title": "마무리",
+     "desc": "대파를 넣고 국물을 끼얹어 2분 졸입니다.",
+     "timerMin": 2
+    }
+   ],
+   "shorts": "",
+   "shortsTitle": "매콤달콤 밥도둑 돼지갈비찜 — 비밀 재료 반 큰술, 고추장 2·진간장 4 양념 비율 (3인분 50분)",
    "shop": {
     "url": "https://link.inpock.co.kr/pstk3",
     "name": "추천 조리도구·식재료 모아보기",
