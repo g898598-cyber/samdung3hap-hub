@@ -3,8 +3,8 @@ window.S3HAP_HUB = {
  "site": {
   "title": "삼둥3합 무료 레시피 자료실",
   "subtitle": "쇼츠에서 본 번호를 입력하면 30분 집밥 레시피가 바로 열려요!",
-  "count": 26,
-  "updated": "2026-12-27",
+  "count": 29,
+  "updated": "2026-12-29",
   "appUrl": "https://g898598-cyber.github.io/samdung-3hap/",
   "mainShopUrl": "https://link.inpock.co.kr/pstk3",
   "shortsCount": 21,
@@ -13,7 +13,9 @@ window.S3HAP_HUB = {
    3,
    10,
    11,
-   12
+   12,
+   28,
+   29
   ]
  },
  "episodes": [
@@ -2529,6 +2531,231 @@ window.S3HAP_HUB = {
    ],
    "shorts": "https://youtube.com/shorts/DpahYt9Gnh0",
    "shortsTitle": "매콤달콤 밥도둑 돼지갈비찜 — 비밀 재료 반 큰술, 고추장 2·진간장 4 양념 비율 (3인분 50분)",
+   "shop": {
+    "url": "https://link.inpock.co.kr/pstk3",
+    "name": "추천 조리도구·식재료 모아보기",
+    "main": true
+   }
+  },
+  {
+   "no": 28,
+   "id": "sogogi-muguk-kimchijeon",
+   "dish": "소고기 뭇국 + 바삭 김치전",
+   "name": "겨울방학 평일 저녁 20분 한상 — 소고기 뭇국 + 바삭 김치전",
+   "tagline": "20분 한상 뚝딱! 뜨끈 뭇국 + 바삭 김치전",
+   "category": "한상",
+   "time": 20,
+   "servings": 2,
+   "image": "assets/img/sogogi-muguk-kimchijeon.jpg",
+   "ingredients": {
+    "main": [
+     {
+      "n": "소고기 국거리",
+      "amount": "150g"
+     },
+     {
+      "n": "무",
+      "amount": "200g"
+     },
+     {
+      "n": "대파",
+      "amount": "1대"
+     },
+     {
+      "n": "잘 익은 김치",
+      "amount": "200g"
+     },
+     {
+      "n": "쪽파",
+      "amount": "약간"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "다진 마늘",
+      "amount": "1큰술"
+     },
+     {
+      "n": "참기름",
+      "amount": "1큰술"
+     },
+     {
+      "n": "국간장",
+      "amount": "1큰술"
+     },
+     {
+      "n": "소금",
+      "amount": "약간"
+     },
+     {
+      "n": "후춧가루",
+      "amount": "약간"
+     },
+     {
+      "n": "물",
+      "amount": "800ml"
+     },
+     {
+      "n": "김치 국물",
+      "amount": "4큰술"
+     },
+     {
+      "n": "부침가루",
+      "amount": "1컵"
+     },
+     {
+      "n": "물",
+      "amount": "150ml"
+     },
+     {
+      "n": "식용유",
+      "amount": "적당량"
+     },
+     {
+      "n": "튀김가루 (비밀 재료)",
+      "amount": "1큰술"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "무·대파 손질",
+     "desc": "무는 0.5cm 나박썰기, 대파는 어슷썰기 해 둡니다.",
+     "timerMin": null
+    },
+    {
+     "title": "참기름에 고기·마늘 볶기",
+     "desc": "냄비에 참기름 1큰술을 두르고 소고기 국거리 150g과 다진 마늘 1큰술을 중불에서 2~3분 볶습니다.",
+     "timerMin": 3
+    },
+    {
+     "title": "무 넣고 볶다가 물 붓기",
+     "desc": "고기 겉면이 익으면 무를 넣고 3~4분 더 볶다가 물 800ml를 붓습니다.",
+     "timerMin": 4
+    },
+    {
+     "title": "국간장 넣고 10분 끓이기",
+     "desc": "국간장 1큰술을 넣고 뚜껑을 덮어 중강불에서 10분 끓입니다. 무가 투명해지면 OK!",
+     "timerMin": 10
+    },
+    {
+     "title": "대파 넣고 간 맞추기",
+     "desc": "대파를 넣고 한소끔 더 끓인 뒤 소금으로 간을 맞추면 소고기 뭇국 완성!",
+     "timerMin": null
+    },
+    {
+     "title": "김치 썰어 담기",
+     "desc": "잘 익은 김치는 잘게 썰어 볼에 담고 김치 국물 4큰술을 함께 넣습니다.",
+     "timerMin": null
+    },
+    {
+     "title": "부침가루·물 섞기",
+     "desc": "부침가루 1컵과 물 150ml를 넣고 가볍게 섞습니다.",
+     "timerMin": null
+    },
+    {
+     "title": "비밀 재료 넣기",
+     "desc": "튀김가루(비밀 재료) 1큰술을 넣고 한 번 더 섞습니다.",
+     "timerMin": null
+    },
+    {
+     "title": "중불에 앞뒤로 부치기",
+     "desc": "달군 팬에 기름을 넉넉히 두르고 반죽을 얇게 펴 중불에서 앞뒤로 노릇하게 부칩니다.",
+     "timerMin": null
+    },
+    {
+     "title": "기름 빼고 썰기",
+     "desc": "키친타월에 올려 기름기를 살짝 빼고 먹기 좋게 썰면 완성!",
+     "timerMin": null
+    }
+   ],
+   "shorts": null,
+   "shortsTitle": "겨울방학 평일 저녁 20분 한상! 소고기 뭇국(소고기 150g·무 200g) + 바삭 김치전(김치 200g·부침가루 1컵), 비밀 재료 1큰술",
+   "video": null,
+   "shop": {
+    "url": "https://link.inpock.co.kr/pstk3",
+    "name": "추천 조리도구·식재료 모아보기",
+    "main": true
+   }
+  },
+  {
+   "no": 29,
+   "id": "jokbal",
+   "dish": "초간단 족발",
+   "name": "냄비 하나로 1시간 뚝딱! 잡내 제로 초간단 족발",
+   "tagline": "사 먹으면 5만 원 → 집에서 2만 원! 잡내 제로 족발",
+   "category": "고기",
+   "time": 70,
+   "servings": 3,
+   "image": "assets/img/jokbal.jpg",
+   "ingredients": {
+    "main": [
+     {
+      "n": "미박사태",
+      "amount": "1kg"
+     },
+     {
+      "n": "통마늘",
+      "amount": "1줌"
+     }
+    ],
+    "sauce": [
+     {
+      "n": "물",
+      "amount": "550ml"
+     },
+     {
+      "n": "간장",
+      "amount": "80ml"
+     },
+     {
+      "n": "미림",
+      "amount": "100ml"
+     },
+     {
+      "n": "굴소스",
+      "amount": "2큰술"
+     },
+     {
+      "n": "흑설탕",
+      "amount": "2큰술"
+     },
+     {
+      "n": "생강쌍화차 (비밀 재료)",
+      "amount": "1병"
+     }
+    ]
+   },
+   "steps": [
+    {
+     "title": "재료 전부 넣기",
+     "desc": "냄비에 미박사태 1kg을 넣고, 물 550ml·간장 80ml·미림 100ml·굴소스 2큰술·흑설탕 2큰술·통마늘 1줌·생강쌍화차(비밀 재료) 1병까지 전부 붓습니다.",
+     "timerMin": null
+    },
+    {
+     "title": "강불에 끓어오르기",
+     "desc": "강불에 올려 끓어오를 때까지 기다립니다.",
+     "timerMin": null
+    },
+    {
+     "title": "중불 1시간 삶기",
+     "desc": "끓어오르면 중불로 줄이고 뚜껑을 덮어 1시간 삶습니다. 중간중간 고기를 뒤집어 위아래가 고루 양념에 배게 해 주세요.",
+     "timerMin": 60
+    },
+    {
+     "title": "10분 뜸 들이기",
+     "desc": "불을 끄고 뚜껑을 덮은 채 10분 그대로 뜸 들입니다.",
+     "timerMin": 10
+    },
+    {
+     "title": "썰어 담기",
+     "desc": "먹기 좋게 썰어 접시에 담으면 완성!",
+     "timerMin": null
+    }
+   ],
+   "shorts": null,
+   "shortsTitle": "초간단 족발 — 비밀 재료 1병으로 잡내 0! 미박사태 1kg·간장 80ml·미림 100ml (3인분 1시간 10분)",
+   "video": null,
    "shop": {
     "url": "https://link.inpock.co.kr/pstk3",
     "name": "추천 조리도구·식재료 모아보기",
