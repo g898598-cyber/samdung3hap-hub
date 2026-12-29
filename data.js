@@ -7,15 +7,14 @@ window.S3HAP_HUB = {
   "updated": "2026-12-29",
   "appUrl": "https://g898598-cyber.github.io/samdung-3hap/",
   "mainShopUrl": "https://link.inpock.co.kr/pstk3",
-  "shortsCount": 21,
+  "shortsCount": 22,
   "noShortsNos": [
    1,
    3,
    10,
    11,
    12,
-   28,
-   29
+   28
   ]
  },
  "episodes": [
@@ -2753,7 +2752,7 @@ window.S3HAP_HUB = {
      "timerMin": null
     }
    ],
-   "shorts": null,
+   "shorts": "https://youtube.com/shorts/j7Do5H24Kts",
    "shortsTitle": "초간단 족발 — 비밀 재료 1병으로 잡내 0! 미박사태 1kg·간장 80ml·미림 100ml (3인분 1시간 10분)",
    "video": null,
    "shop": {
